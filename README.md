@@ -134,3 +134,26 @@ for everything)
 ```
 
 
+## 3D printed holder 
+
+Some models have a designated mounting location for the internal Wi-Fi module.
+
+This 3D-printed holder for the PCB can be secured using a short 3mm wood screw, or double-sided tape
+
+### Download
+
+- [toshiba-holder.stl](holder/toshba-holder.stl)
+
+### Tested on:
+
+- ✅ Toshiba Polar 25
+- ✅ Toshiba Polar 35
+
+
+
+
+![Holder installed](holder/toshiba-holder-installed.png?raw=true "Holder installed")
+
+![Holder](holder/toshiba-holder.png?raw=true "Holder")
+
+
